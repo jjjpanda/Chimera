@@ -73,7 +73,7 @@ services:
     restart: unless-stopped
 
   postgres:
-    image: postgres:15.18@sha256:74e110c41804365e3915fcc09d5e7a1eff50161aaa94d5da0e58e0cd75ae509c
+    image: postgres:19.0@sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e
     environment:
       TZ: UTC
       PGTZ: UTC
